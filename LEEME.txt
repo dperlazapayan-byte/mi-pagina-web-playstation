@@ -1,0 +1,23 @@
+ACTIVIDAD PRACTICA III - HORARIO SEMANAL MULTIMEDIA
+
+Archivos:
+- index.html: estructura HTML y horario semanal.
+- styles.css: diseño y estilos.
+- script.js: cinco eventos de JavaScript.
+- assets/: ilustraciones SVG utilizadas en la pagina.
+
+Como abrir:
+1. Extrae el archivo ZIP.
+2. Abre la carpeta del proyecto.
+3. Haz doble clic en index.html o abrelo con Visual Studio Code.
+
+Eventos incluidos:
+1. click: resalta el dia seleccionado.
+2. mouseover: muestra informacion de la actividad.
+3. dblclick: marca una actividad como realizada.
+4. change: filtra actividades por categoria.
+5. keydown: al presionar la tecla H, muestra todo el horario.
+
+El horario contiene ejemplos de actividades que puedes modificar segun tu semana.
+La tabla utiliza rowspan y colspan para fusionar filas y columnas.
+Los enlaces externos y el contenido de YouTube requieren conexion a internet.

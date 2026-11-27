@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi semana multimedia | PlayStation</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="hero">
+    <nav><a class="brand" href="#inicio">PLAY<span>WEEK</span></a><a href="#horario">Mi horario</a></nav>
+    <section id="inicio" class="intro">
+      <p class="eyebrow">ACTIVIDAD PRÁCTICA III</p>
+      <h1>Mi semana en<br><span>modo multimedia</span></h1>
+      <p>Un horario semanal interactivo con enlaces, imágenes y videos. Haz clic en un día para destacarlo y doble clic en una actividad para marcarla como realizada.</p>
+      <a class="main-link" href="#horario">Ver horario ↓</a>
+    </section>
+    <div class="hero-art" aria-label="Ilustración decorativa de un control de videojuegos">
+      <div class="controller"><span class="cross">✣</span><span class="stick one"></span><span class="stick two"></span><span class="buttons">●<br>×</span></div>
+      <div class="glow"></div>
+    </div>
+  </header>
+
+  <main id="horario">
+    <div class="section-heading">
+      <div><p class="eyebrow">PLANIFICACIÓN SEMANAL</p><h2>Mi horario</h2></div>
+      <label class="filter-label">Mostrar:
+        <select id="categoryFilter">
+          <option value="all">Todas las actividades</option>
+          <option value="study">Estudio</option>
+          <option value="sport">Deporte</option>
+          <option value="fun">Entretenimiento</option>
+          <option value="rest">Descanso</option>
+        </select>
+      </label>
+    </div>
+
+    <p class="hint">Consejo: haz clic en el nombre de un día para resaltarlo. Haz doble clic en una actividad para marcarla como completada.</p>
+    <div class="table-wrap">
+      <table id="weekTable">
+        <thead>
+          <tr>
+            <th class="time-col">HORA</th>
+            <th>LUNES</th><th>MARTES</th><th>MIÉRCOLES</th><th>JUEVES</th><th>VIERNES</th><th>SÁBADO</th><th>DOMINGO</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>7:00 – 8:00</th>
+            <td rowspan="2" class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Clases / tareas</strong><a href="https://www.youtube.com/results?search_query=tecnicas+de+estudio" target="_blank" rel="noopener">Ver consejos de estudio ↗</a></td>
+            <td rowspan="2" class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Lectura y apuntes</strong><a href="https://www.youtube.com/results?search_query=como+tomar+apuntes" target="_blank" rel="noopener">Video de apoyo ↗</a></td>
+            <td rowspan="2" class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Clases / tareas</strong><a href="https://www.khanacademy.org/" target="_blank" rel="noopener">Khan Academy ↗</a></td>
+            <td rowspan="2" class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Diseño y práctica</strong><a href="https://www.youtube.com/results?search_query=diseno+web+html+css" target="_blank" rel="noopener">Aprender diseño web ↗</a></td>
+            <td rowspan="2" class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Repaso semanal</strong><a href="https://www.youtube.com/results?search_query=metodos+de+repaso" target="_blank" rel="noopener">Técnicas de repaso ↗</a></td>
+            <td rowspan="2" class="activity sport" data-category="sport"><span class="tag">DEPORTE</span><strong>Entrenamiento</strong><a href="https://www.youtube.com/results?search_query=calentamiento+futbol" target="_blank" rel="noopener">Rutina de fútbol ↗</a></td>
+            <td rowspan="2" class="activity rest" data-category="rest"><span class="tag">DESCANSO</span><strong>Despertar tranquilo</strong><a href="https://www.youtube.com/results?search_query=musica+relajante" target="_blank" rel="noopener">Música relajante ↗</a></td>
+          </tr>
+          <tr><th>8:00 – 9:00</th></tr>
+          <tr>
+            <th>9:00 – 10:00</th>
+            <td class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Trabajo individual</strong></td>
+            <td class="activity sport" data-category="sport"><span class="tag">DEPORTE</span><strong>Actividad física</strong></td>
+            <td class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Proyecto web</strong></td>
+            <td class="activity sport" data-category="sport"><span class="tag">DEPORTE</span><strong>Ejercicio</strong></td>
+            <td class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Entregar trabajos</strong></td>
+            <td colspan="2" rowspan="2" class="activity fun" data-category="fun"><span class="tag">TIEMPO LIBRE</span><strong>Videojuegos con amigos</strong><a href="https://www.playstation.com/es-co/" target="_blank" rel="noopener">Explorar PlayStation ↗</a><img src="assets/gaming.svg" alt="Ilustración de un control de videojuegos"></td>
+          </tr>
+          <tr>
+            <th>10:00 – 11:00</th>
+            <td colspan="2" class="activity rest" data-category="rest"><span class="tag">PAUSA</span><strong>Descanso y merienda</strong></td>
+            <td class="activity rest" data-category="rest"><span class="tag">PAUSA</span><strong>Descanso</strong></td>
+            <td colspan="2" class="activity rest" data-category="rest"><span class="tag">PAUSA</span><strong>Tiempo libre</strong></td>
+          </tr>
+          <tr>
+            <th>11:00 – 12:00</th>
+            <td colspan="5" class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Avanzar pendientes y organizar materiales</strong><a href="https://www.youtube.com/results?search_query=organizacion+del+tiempo+estudiantes" target="_blank" rel="noopener">Video: organizar el tiempo ↗</a></td>
+            <td rowspan="2" class="activity sport" data-category="sport"><span class="tag">DEPORTE</span><strong>Fútbol</strong><a href="https://www.youtube.com/results?search_query=ejercicios+tecnicos+futbol" target="_blank" rel="noopener">Ejercicios técnicos ↗</a></td>
+            <td rowspan="2" class="activity rest" data-category="rest"><span class="tag">DESCANSO</span><strong>Tiempo en familia</strong></td>
+          </tr>
+          <tr>
+            <th>12:00 – 1:00</th>
+            <td colspan="5" class="activity rest" data-category="rest"><span class="tag">DESCANSO</span><strong>Almuerzo y pausa</strong></td>
+          </tr>
+          <tr>
+            <th>2:00 – 4:00</th>
+            <td colspan="2" rowspan="2" class="activity fun" data-category="fun"><span class="tag">CREATIVIDAD</span><strong>Diseño / proyecto personal</strong><a href="https://www.figma.com/" target="_blank" rel="noopener">Abrir Figma ↗</a></td>
+            <td colspan="2" class="activity fun" data-category="fun"><span class="tag">ENTRETENIMIENTO</span><strong>Ver una serie o película</strong><a href="https://www.youtube.com/" target="_blank" rel="noopener">Explorar videos ↗</a></td>
+            <td rowspan="2" class="activity study" data-category="study"><span class="tag">ESTUDIO</span><strong>Preparar la próxima semana</strong></td>
+            <td rowspan="2" colspan="2" class="activity fun" data-category="fun"><span class="tag">MULTIMEDIA</span><strong>Película o videos</strong><a href="https://www.youtube.com/" target="_blank" rel="noopener">Abrir YouTube ↗</a><img src="assets/video.svg" alt="Ilustración de pantalla de video"></td>
+          </tr>
+          <tr>
+            <th>4:00 – 6:00</th>
+            <td colspan="2" class="activity sport" data-category="sport"><span class="tag">DEPORTE</span><strong>Caminar / entrenar</strong></td>
+          </tr>
+          <tr>
+            <th>7:00 – 8:00</th>
+            <td colspan="7" class="activity rest" data-category="rest"><span class="tag">TODOS LOS DÍAS</span><strong>Cena, descanso y preparar el día siguiente</strong></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section class="media-section">
+      <div><p class="eyebrow">CONTENIDO MULTIMEDIA</p><h2>Un momento para inspirarte</h2><p>Este video está relacionado con el mundo de los videojuegos. Selecciona la imagen para abrir el contenido.</p></div>
+      <a class="video-card" href="https://www.youtube.com/results?search_query=historia+de+playstation" target="_blank" rel="noopener">
+        <img src="assets/playstation.svg" alt="Ilustración de una consola PlayStation">
+        <span class="play">▶</span><strong>Explorar la historia de PlayStation</strong>
+      </a>
+    </section>
+    <div id="message" class="message" role="status" aria-live="polite">¡Organiza tu semana y disfruta cada actividad!</div>
+  </main>
+  <footer><span>PLAYWEEK</span> · Horario semanal multimedia · Actividad práctica III</footer>
+</body>
+</html>
